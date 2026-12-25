@@ -67,7 +67,7 @@ void main() {
 
     // Create a List of Strings (`List<String>`) named `subsystems` using `new ArrayList<>()`.
     // Add the strings "Drivetrain", "Intake", and "Shooter" to `subsystems`.
-    List<String> subsystems=new ArrayList<>()
+    List<String> subsystems=new ArrayList<>();
     subsystems.add("Drivetrain");
     subsystems.add("Intake");
     subsystems.add("Shooter");
